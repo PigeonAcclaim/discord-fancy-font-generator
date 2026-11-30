@@ -8,11 +8,11 @@
 
 <br/><br/>
 
-<a href="https://share.google/qxowNCFa9io7RToRa"><img src="https://img.shields.io/badge/%E2%9C%A8_EXPLORE_FONT_STYLES-FF6B9E?style=for-the-badge&labelColor=24143F&logoColor=white" height="48" alt="Explore font styles"/></a>
+<a href="https://share.google/uBjMoxApUbvTUZuAZ"><img src="https://img.shields.io/badge/%E2%9C%A8_EXPLORE_FONT_STYLES-FF6B9E?style=for-the-badge&labelColor=24143F&logoColor=white" height="48" alt="Explore font styles"/></a>
 &nbsp;
-<a href="https://share.google/qxowNCFa9io7RToRa"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_OPEN_TEXT_STUDIO-A78BFA?style=for-the-badge&labelColor=24143F&logoColor=white" height="48" alt="Open text studio"/></a>
+<a href="https://share.google/uBjMoxApUbvTUZuAZ"><img src="https://img.shields.io/badge/%F0%9F%8E%A8_OPEN_TEXT_STUDIO-A78BFA?style=for-the-badge&labelColor=24143F&logoColor=white" height="48" alt="Open text studio"/></a>
 &nbsp;
-<a href="https://share.google/qxowNCFa9io7RToRa"><img src="https://img.shields.io/badge/%F0%9F%92%AB_GET_CREATIVE-FFB86B?style=for-the-badge&labelColor=24143F&logoColor=white" height="48" alt="Get creative"/></a>
+<a href="https://share.google/uBjMoxApUbvTUZuAZ"><img src="https://img.shields.io/badge/%F0%9F%92%AB_GET_CREATIVE-FFB86B?style=for-the-badge&labelColor=24143F&logoColor=white" height="48" alt="Get creative"/></a>
 
 <br/><br/>
 
